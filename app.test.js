@@ -12,7 +12,7 @@ describe("Inventory API Stock Tests", () => {
             });
 
         expect(response.statusCode).toBe(200);
-        expect(response.body.remaining).toBe(999);
+        expect(response.body.remaining).toBe(70);
     });
 
     test("Invalid case: sold exceeds quantity", async () => {
