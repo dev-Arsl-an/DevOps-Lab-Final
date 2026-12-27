@@ -1,0 +1,12 @@
+
+groups:
+  - name: inventory-alerts
+    rules:
+      - alert: AppDown
+        expr: up{job="inventory-api"} == 0
+        for: 15s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Inventory API is down"
+          description: "The Inventory API is unavailable."
